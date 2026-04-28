@@ -1,0 +1,60 @@
+body {
+    font-family: Arial;
+    background-color: lightgray;
+}
+
+
+form {
+    width: 500px;
+    margin: 40px auto;
+}
+
+
+fieldset {
+    border: 2px solid black;
+    padding: 20px;
+    background-color: #e6e6e6;
+}
+
+/* each row */
+.row {
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+/* left label boxes */
+label {
+    width: 130px;
+    background-color: #4a6fb3;
+    color: white;
+    padding: 10px;
+    border-radius: 8px;
+    text-align: center;
+    margin-right: 15px;
+   
+}
+
+/* input fields */
+input[type="text"] {
+    flex: 1;
+    padding: 10px;
+    background-color: #4a6fb3;
+    border: none;
+    border-radius: 3px;
+    color: white;
+}
+
+/* submit button */
+input[type="submit"] {
+    display: block;
+    margin-left: auto;
+    margin-top: 10px;
+    padding: 10px 25px;
+    background-color: #4a6fb3;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    box-shadow: 0 2px 3px rgba(0,0,0,0.3);
+}
